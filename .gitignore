@@ -1,0 +1,14 @@
+venv/
+.env
+__pycache__/
+*.py[cod]
+instance/
+.pytest_cache/
+.coverage
+# Local database and backup files
+*.db
+backups/
+
+# Generated Python files
+__pycache__/
+.DS_Store
